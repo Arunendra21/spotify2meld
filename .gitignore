@@ -1,0 +1,21 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+*.keystore
+*.jks
+
+# Python tool
+pc-tool/.venv/
+pc-tool/work/
+__pycache__/
+*.pyc
+
+# Backups and exports (never commit your own library)
+*.backup
+!app/src/test/resources/Meld_test.backup
+Spotify Account Data/
